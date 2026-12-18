@@ -368,7 +368,7 @@ html[data-theme="light"] .icon-sun {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.15fr 0.95fr;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
   gap: 44px;
   align-items: center;
 }
@@ -510,7 +510,7 @@ html[data-theme="light"] .icon-sun {
 .hero-portrait-wrap {
   position: relative;
   width: 100%;
-  max-width: 405px;
+  max-width: 340px;
 }
 
 .hero-portrait-wrap::before {
