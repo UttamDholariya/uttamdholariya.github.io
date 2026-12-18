@@ -25,12 +25,14 @@
   // Mobile navigation toggle
   menuToggle?.addEventListener("click", () => {
     const isOpen = navLinks.classList.toggle("open");
+    menuToggle.classList.toggle("is-active", isOpen);
     menuToggle.setAttribute("aria-expanded", String(isOpen));
   });
 
   navLinks?.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => {
       navLinks.classList.remove("open");
+      menuToggle?.classList.remove("is-active");
       menuToggle?.setAttribute("aria-expanded", "false");
     });
   });

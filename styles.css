@@ -75,6 +75,8 @@ html[data-theme="light"] {
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 84px;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
@@ -82,7 +84,8 @@ body {
   background-color: var(--bg);
   color: var(--text);
   line-height: 1.65;
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
   -webkit-font-smoothing: antialiased;
   transition: background-color 280ms ease, color 280ms ease;
 }
@@ -358,6 +361,18 @@ html[data-theme="light"] .icon-sun {
   border-radius: 2px;
   background: var(--text);
   transition: transform 220ms ease, opacity 220ms ease;
+}
+
+.menu-toggle.is-active span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.menu-toggle.is-active span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle.is-active span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
 }
 
 /* Hero Section */
@@ -1172,6 +1187,11 @@ html[data-theme="light"] .project-body {
   min-width: 0;
 }
 
+.contact-card-link > div {
+  min-width: 0;
+  flex: 1;
+}
+
 .contact-card-link svg {
   width: 20px;
   height: 20px;
@@ -1288,48 +1308,70 @@ html[data-theme="light"] .project-body {
   .status-dot { animation: none; }
 }
 
+/* Prevent CSS Grid tracks from blowing out on narrow screens */
+.hero-content,
+.hero-visual,
+.pillars-grid > *,
+.skills-grid > *,
+.exp-edu-layout > *,
+.projects-grid > *,
+.contact-banner > * {
+  min-width: 0;
+}
+
 /* Responsive Breakpoints */
 @media (max-width: 1024px) {
   .hero-grid {
-    grid-template-columns: 1fr;
-    gap: 34px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
   }
 
   .hero-visual {
-    justify-content: flex-start;
+    justify-content: center;
   }
 
   .pillars-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .exp-edu-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .contact-banner {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
 @media (max-width: 768px) {
+  html {
+    scroll-padding-top: 76px;
+  }
+
   .section {
     padding: 34px 0;
   }
 
   .hero {
-    padding-top: 30px;
-    padding-bottom: 34px;
+    padding-top: 26px;
+    padding-bottom: 32px;
+  }
+
+  .header-inner {
+    height: 64px;
+    gap: 12px;
   }
 
   .nav-links {
     position: fixed;
-    top: 72px;
+    top: 64px;
     left: 0;
     right: 0;
+    z-index: 99;
     background: var(--bg-solid);
     border-bottom: 1px solid var(--border);
-    padding: 16px 24px 22px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.28);
+    padding: 16px 20px 22px;
     flex-direction: column;
     align-items: stretch;
     gap: 6px;
@@ -1352,7 +1394,7 @@ html[data-theme="light"] .project-body {
   .pillars-grid,
   .skills-grid,
   .projects-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .timeline {
@@ -1374,5 +1416,168 @@ html[data-theme="light"] .project-body {
 
   .contact-banner {
     padding: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .header-inner {
+    gap: 8px;
+  }
+
+  .brand {
+    gap: 8px;
+    min-width: 0;
+  }
+
+  .brand-mark {
+    width: 32px;
+    height: 32px;
+    font-size: 0.82rem;
+    flex-shrink: 0;
+  }
+
+  .brand-text {
+    font-size: 0.92rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .header-actions {
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  .icon-btn,
+  .menu-toggle {
+    width: 34px;
+    height: 34px;
+  }
+
+  .header-actions .btn-sm {
+    padding: 7px 10px;
+    font-size: 0.78rem;
+    gap: 5px;
+  }
+
+  .status-pill {
+    font-size: 0.76rem;
+    padding: 5px 11px;
+    margin-bottom: 16px;
+  }
+
+  .hero-title {
+    font-size: 1.98rem;
+    margin-bottom: 14px;
+  }
+
+  .hero-subtitle {
+    font-size: 0.97rem;
+    margin-bottom: 22px;
+  }
+
+  .hero-cta {
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 22px;
+  }
+
+  .hero-cta .btn {
+    width: 100%;
+  }
+
+  .hero-socials {
+    gap: 8px;
+  }
+
+  .social-chip {
+    font-size: 0.8rem;
+    padding: 7px 11px;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .hero-portrait-wrap {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .hero-portrait-overlay {
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    padding: 10px 8px;
+    gap: 4px;
+    border-radius: 14px;
+  }
+
+  .portrait-stat-val {
+    font-size: 0.9rem;
+  }
+
+  .portrait-stat-lbl {
+    font-size: 0.65rem;
+  }
+
+  .filter-btn {
+    padding: 7px 12px;
+    font-size: 0.82rem;
+  }
+
+  .skill-group,
+  .pillar-card,
+  .info-card {
+    padding: 20px 18px;
+  }
+
+  .timeline {
+    padding-left: 14px;
+  }
+
+  .timeline-item {
+    padding: 18px 16px;
+  }
+
+  .timeline-marker {
+    left: -15px;
+    width: 12px;
+    height: 12px;
+    top: 22px;
+  }
+
+  .project-visual {
+    height: 195px;
+    padding: 14px 16px;
+  }
+
+  .project-body {
+    padding: 18px 18px 20px;
+  }
+
+  .project-meta-row {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .contact-banner {
+    padding: 20px 16px;
+    gap: 20px;
+  }
+
+  .contact-row {
+    padding: 10px 12px;
+    gap: 8px;
+  }
+
+  .contact-card-link {
+    gap: 10px;
+  }
+
+  .contact-value {
+    font-size: 0.85rem;
   }
 }
