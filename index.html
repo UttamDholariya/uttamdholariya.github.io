@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uttam Dholariya — WordPress &amp; PHP Developer</title>
+  <meta name="description" content="Portfolio of Uttam Dholariya, a WordPress &amp; PHP Developer from Ahmedabad, India specializing in custom themes, plugins, PHP, MySQL, JavaScript, performance optimization, and security." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Layers -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--one" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--two" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Uttam Dholariya Home">
+        <span class="brand-mark">UD</span>
+        <span class="brand-text">Uttam Dholariya</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Work</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle Light / Dark Mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+        </button>
+
+        <a href="assets/Uttam_Dholariya_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+          <span>Resume</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>WordPress &amp; PHP Developer &bull; Ahmedabad, India</span>
+          </div>
+
+          <h1 class="hero-title">
+            Building fast, secure <span class="gradient-text">WordPress &amp; PHP</span> web experiences.
+          </h1>
+
+          <p class="hero-subtitle">
+            I'm <strong>Uttam Dholariya</strong>, a developer with <strong>2+ years of hands-on experience</strong> crafting custom WordPress themes and plugins, optimizing site performance, hardening security, and shipping clean PHP, MySQL &amp; JavaScript solutions.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="assets/Uttam_Dholariya_Resume.pdf" download="Uttam_Dholariya_Resume.pdf" class="btn btn-secondary">
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com/UttamDholariya" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/uttam-dholariya-534151244" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="mailto:uttamdholariya1@gmail.com" class="social-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>uttamdholariya1@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Developer Code Card -->
+        <div class="hero-visual reveal">
+          <div class="code-card spotlight-card">
+            <div class="code-card-header">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot dot--red"></span>
+                <span class="dot dot--yellow"></span>
+                <span class="dot dot--green"></span>
+              </div>
+              <div class="code-tabs" role="tablist" aria-label="Developer profile code snippets">
+                <button class="code-tab active" type="button" role="tab" aria-selected="true" data-tab="php">profile.php</button>
+                <button class="code-tab" type="button" role="tab" aria-selected="false" data-tab="json">stack.json</button>
+              </div>
+            </div>
+
+            <div class="code-body">
+              <pre class="code-panel active" id="tab-php"><code><span class="c-comment">&lt;?php</span>
+<span class="c-comment">/**</span>
+<span class="c-comment"> * Developer Profile: Uttam Dholariya</span>
+<span class="c-comment"> * WordPress &amp; PHP Engineer</span>
+<span class="c-comment"> */</span>
+
+<span class="c-keyword">final class</span> <span class="c-class">UttamDholariya</span> {
+    <span class="c-keyword">public string</span> <span class="c-var">$role</span>       = <span class="c-str">'WordPress &amp; PHP Developer'</span>;
+    <span class="c-keyword">public string</span> <span class="c-var">$location</span>   = <span class="c-str">'Ahmedabad, Gujarat'</span>;
+    <span class="c-keyword">public string</span> <span class="c-var">$experience</span> = <span class="c-str">'2+ Years'</span>;
+
+    <span class="c-keyword">public function</span> <span class="c-fn">focusAreas</span>(): <span class="c-keyword">array</span> {
+        <span class="c-keyword">return</span> [
+            <span class="c-str">'Custom Themes &amp; Plugins'</span>,
+            <span class="c-str">'PHP &amp; MySQL Backends'</span>,
+            <span class="c-str">'Speed &amp; Core Web Vitals'</span>,
+            <span class="c-str">'Security &amp; Maintenance'</span>,
+        ];
+    }
+}</code></pre>
+
+              <pre class="code-panel" id="tab-json"><code>{
+  <span class="c-key">"name"</span>: <span class="c-str">"Uttam Dholariya"</span>,
+  <span class="c-key">"education"</span>: {
+    <span class="c-key">"degree"</span>: <span class="c-str">"B.C.A. (2021–2024)"</span>,
+    <span class="c-key">"university"</span>: <span class="c-str">"Gujarat University"</span>,
+    <span class="c-key">"cgpa"</span>: <span class="c-num">7.3</span>
+  },
+  <span class="c-key">"core_stack"</span>: [
+    <span class="c-str">"WordPress"</span>, <span class="c-str">"PHP"</span>, <span class="c-str">"MySQL"</span>,
+    <span class="c-str">"JavaScript"</span>, <span class="c-str">"jQuery"</span>, <span class="c-str">"HTML5"</span>, <span class="c-str">"CSS3"</span>
+  ],
+  <span class="c-key">"languages"</span>: [<span class="c-str">"English"</span>, <span class="c-str">"Hindi"</span>, <span class="c-str">"Gujarati"</span>]
+}</code></pre>
+            </div>
+
+            <div class="code-card-footer">
+              <div class="metric-mini">
+                <span class="metric-value">2+ Yrs</span>
+                <span class="metric-label">WordPress &amp; PHP</span>
+              </div>
+              <div class="metric-mini">
+                <span class="metric-value">B.C.A.</span>
+                <span class="metric-label">CGPA 7.3</span>
+              </div>
+              <div class="metric-mini">
+                <span class="metric-value">3</span>
+                <span class="metric-label">Languages</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Value Pillars -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About &amp; Craft</span>
+          <h2 class="section-title">Engineering reliable websites from theme layer to database</h2>
+          <p class="section-lead">
+            Results-driven WordPress &amp; PHP Developer dedicated to writing clean, maintainable code, collaborating seamlessly with cross-functional teams, and keeping production websites fast, secure, and dependable.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card spotlight-card reveal">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                <path d="M3 9h18"></path>
+                <path d="M9 21V9"></path>
+              </svg>
+            </div>
+            <h3>Custom WordPress Architecture</h3>
+            <p>Tailored theme and plugin development built to match exact design requirements while preserving clean WordPress standards and extensibility.</p>
+          </article>
+
+          <article class="pillar-card spotlight-card reveal">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+              </svg>
+            </div>
+            <h3>PHP &amp; MySQL Engineering</h3>
+            <p>Server-side logic, authentication flows, form handling, and structured database queries paired with responsive HTML, CSS, and JavaScript interfaces.</p>
+          </article>
+
+          <article class="pillar-card spotlight-card reveal">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"></path>
+              </svg>
+            </div>
+            <h3>Performance Optimization</h3>
+            <p>Proactive tuning for fast load times, responsive layouts across devices, and smooth front-end interactions without unnecessary bloat.</p>
+          </article>
+
+          <article class="pillar-card spotlight-card reveal">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+            </div>
+            <h3>Security &amp; Maintenance</h3>
+            <p>Regular core, theme, and plugin updates, security hardening, and rapid bug troubleshooting to guarantee uninterrupted website operation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Competencies & Technical Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Technical Arsenal</span>
+          <h2 class="section-title">Core Competencies &amp; Skills</h2>
+          <p class="section-lead">Filter by area to explore the technologies and engineering practices I work with daily.</p>
+        </div>
+
+        <div class="skills-filter reveal" role="tablist" aria-label="Filter skills by category">
+          <button class="filter-btn active" type="button" data-filter="all">All Skills</button>
+          <button class="filter-btn" type="button" data-filter="cms">CMS &amp; WordPress</button>
+          <button class="filter-btn" type="button" data-filter="languages">Languages &amp; DB</button>
+          <button class="filter-btn" type="button" data-filter="perf">Performance &amp; Security</button>
+          <button class="filter-btn" type="button" data-filter="engineering">Engineering Practices</button>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <article class="skill-group spotlight-card reveal" data-category="cms">
+            <div class="skill-group-head">
+              <span class="skill-badge-dot dot-teal"></span>
+              <h3>CMS &amp; Development</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="tech-pill">WordPress</span>
+              <span class="tech-pill">Custom Theme Development</span>
+              <span class="tech-pill">Custom Plugin Development</span>
+              <span class="tech-pill">Website Maintenance</span>
+            </div>
+          </article>
+
+          <article class="skill-group spotlight-card reveal" data-category="languages">
+            <div class="skill-group-head">
+              <span class="skill-badge-dot dot-amber"></span>
+              <h3>Languages &amp; Database</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="tech-pill">PHP</span>
+              <span class="tech-pill">JavaScript</span>
+              <span class="tech-pill">jQuery</span>
+              <span class="tech-pill">MySQL</span>
+              <span class="tech-pill">HTML5</span>
+              <span class="tech-pill">CSS3</span>
+            </div>
+          </article>
+
+          <article class="skill-group spotlight-card reveal" data-category="perf">
+            <div class="skill-group-head">
+              <span class="skill-badge-dot dot-cyan"></span>
+              <h3>Performance &amp; Security</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="tech-pill">Performance Optimization</span>
+              <span class="tech-pill">Security Enhancements</span>
+              <span class="tech-pill">Core &amp; Plugin Updates</span>
+              <span class="tech-pill">Bug Fixing &amp; Troubleshooting</span>
+            </div>
+          </article>
+
+          <article class="skill-group spotlight-card reveal" data-category="engineering">
+            <div class="skill-group-head">
+              <span class="skill-badge-dot dot-violet"></span>
+              <h3>Engineering Practices</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="tech-pill">Responsive Web Design</span>
+              <span class="tech-pill">Technical Issue Resolution</span>
+              <span class="tech-pill">Team Collaboration</span>
+              <span class="tech-pill">GitHub</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Career &amp; Academics</span>
+          <h2 class="section-title">Experience &amp; Education</h2>
+        </div>
+
+        <div class="exp-edu-layout">
+          <!-- Experience Timeline -->
+          <div class="timeline reveal">
+            <article class="timeline-item spotlight-card">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-top">
+                <div>
+                  <h3 class="timeline-role">WordPress Developer</h3>
+                  <p class="timeline-company">QuanticEdge Software Solutions LLP</p>
+                </div>
+                <span class="duration-badge">2 Years</span>
+              </div>
+              <p class="timeline-summary">
+                End-to-end WordPress website development, theme and plugin customization, performance tuning, and ongoing maintenance.
+              </p>
+              <ul class="timeline-bullets">
+                <li><strong>Engineered</strong> and customized WordPress themes and plugins using <strong>PHP, HTML, CSS, and JavaScript</strong> to deliver responsive, user-friendly, and reliable websites.</li>
+                <li><strong>Executed</strong> website <strong>performance optimization</strong> and <strong>security enhancements</strong> to maintain fast load times, platform stability, and strong site protection.</li>
+                <li><strong>Managed</strong> regular WordPress core, theme, and plugin updates alongside routine maintenance for uninterrupted operation.</li>
+                <li><strong>Resolved</strong> technical issues and bugs proactively across maintained websites, improving overall reliability and end-user experience.</li>
+                <li><strong>Collaborated</strong> with cross-functional team members and contributed to learning-based projects to deliver consistent, maintainable solutions.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item spotlight-card">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-top">
+                <div>
+                  <h3 class="timeline-role">Software Intern</h3>
+                  <p class="timeline-company">MeghaRaj TechnoSoft</p>
+                </div>
+                <span class="duration-badge">4 Months</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li><strong>Completed</strong> a 4-month software internship, supporting web development tasks, collaborative team workflows, and real-world project execution.</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Education & Languages Sidebar -->
+          <aside class="edu-sidebar reveal">
+            <div class="info-card spotlight-card">
+              <div class="info-card-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+                <span>Education</span>
+              </div>
+              <h3>Bachelor of Computer Application (B.C.A.)</h3>
+              <p class="edu-institute">Shri Chimanbhai Patel Institute of Computer Application</p>
+              <p class="edu-uni">Gujarat University &bull; Ahmedabad</p>
+              <div class="edu-tags">
+                <span class="meta-chip">2021 – 2024</span>
+                <span class="meta-chip meta-chip--accent">CGPA: 7.3</span>
+              </div>
+            </div>
+
+            <div class="info-card spotlight-card">
+              <div class="info-card-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M2 12h20"></path>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+                <span>Languages</span>
+              </div>
+              <ul class="languages-grid">
+                <li>
+                  <span class="lang-name">English</span>
+                  <span class="lang-tag">Professional</span>
+                </li>
+                <li>
+                  <span class="lang-name">Hindi</span>
+                  <span class="lang-tag">Fluent</span>
+                </li>
+                <li>
+                  <span class="lang-name">Gujarati</span>
+                  <span class="lang-tag">Native</span>
+                </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Work & Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Selected Work</span>
+          <h2 class="section-title">Live Projects &amp; Production Builds</h2>
+          <p class="section-lead">Real-world WordPress, WooCommerce, and custom PHP platforms I have contributed to.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Beauty Savers -->
+          <article class="project-card project-card--with-bg spotlight-card reveal">
+            <div class="project-bg project-bg--beauty" aria-hidden="true"></div>
+
+            <div class="project-visual">
+              <div class="project-url-pill">
+                <span class="url-dot" aria-hidden="true"></span>
+                <span>beautysavers.ae</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-type">E-Commerce &bull; WordPress</span>
+                <a href="https://beautysavers.ae/" target="_blank" rel="noopener noreferrer" class="project-ext" aria-label="Visit Beauty Savers website">
+                  <span>Visit Live Site</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+              </div>
+              <h3>Beauty Savers — UAE Cosmetics &amp; Skincare Store</h3>
+              <p>
+                Worked on the WordPress and WooCommerce storefront for Beauty Savers UAE, supporting a multi-brand beauty, skincare, and haircare catalog with responsive UI customization, performance optimization, security maintenance, and smooth e-commerce workflows.
+              </p>
+              <div class="project-stack">
+                <span>WordPress</span>
+                <span>WooCommerce</span>
+                <span>PHP</span>
+                <span>JavaScript</span>
+                <span>CSS3</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Fassalab / e.fassaha.com -->
+          <article class="project-card project-card--with-bg spotlight-card reveal">
+            <div class="project-bg project-bg--fassaha" aria-hidden="true"></div>
+
+            <div class="project-visual">
+              <div class="project-url-pill">
+                <span class="url-dot" aria-hidden="true"></span>
+                <span>e.fassaha.com</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-type">EdTech &bull; Custom WordPress</span>
+                <a href="https://e.fassaha.com/" target="_blank" rel="noopener noreferrer" class="project-ext" aria-label="Visit e.fassaha.com website">
+                  <span>Visit Live Site</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+              </div>
+              <h3>Fassalab — Interactive Arabic Learning Platform</h3>
+              <p>
+                Contributed to a custom WordPress learning portal featuring bespoke LMS and gamification plugins, REST API integrations, Arabic writing and conjugation practice modules, progression tracking, and ongoing platform performance and security maintenance.
+              </p>
+              <div class="project-stack">
+                <span>WordPress</span>
+                <span>Custom Plugins</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>REST API</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-banner spotlight-card reveal">
+          <div class="contact-info">
+            <span class="section-eyebrow">Get In Touch</span>
+            <h2>Let's build something fast, clean, and reliable.</h2>
+            <p>
+              Open to WordPress Developer, PHP Developer, and Full-Stack Web opportunities. Reach out directly via email, phone, or LinkedIn.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <div class="contact-row">
+              <a href="mailto:uttamdholariya1@gmail.com" class="contact-card-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <span class="contact-value">uttamdholariya1@gmail.com</span>
+                </div>
+              </a>
+              <button class="copy-btn" type="button" data-copy="uttamdholariya1@gmail.com" aria-label="Copy email address" title="Copy email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                </svg>
+              </button>
+            </div>
+
+            <div class="contact-row">
+              <a href="tel:+916353791457" class="contact-card-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <div>
+                  <span class="contact-label">Phone</span>
+                  <span class="contact-value">+91 6353791457</span>
+                </div>
+              </a>
+              <button class="copy-btn" type="button" data-copy="+91 6353791457" aria-label="Copy phone number" title="Copy phone">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                </svg>
+              </button>
+            </div>
+
+            <div class="contact-row contact-row--location">
+              <div class="contact-card-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <div>
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Ahmedabad, Gujarat, India</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Uttam Dholariya. Built with clean HTML, CSS &amp; JavaScript.</p>
+      <div class="footer-links">
+        <a href="https://github.com/UttamDholariya" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/uttam-dholariya-534151244" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="assets/Uttam_Dholariya_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume PDF</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
