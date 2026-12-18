@@ -35,25 +35,6 @@
     });
   });
 
-  // Hero code card tabs
-  const codeTabs = document.querySelectorAll(".code-tab");
-  const codePanels = document.querySelectorAll(".code-panel");
-
-  codeTabs.forEach((tab) => {
-    tab.addEventListener("click", () => {
-      const target = tab.getAttribute("data-tab");
-      codeTabs.forEach((btn) => {
-        const active = btn === tab;
-        btn.classList.toggle("active", active);
-        btn.setAttribute("aria-selected", String(active));
-      });
-
-      codePanels.forEach((panel) => {
-        panel.classList.toggle("active", panel.id === `tab-${target}`);
-      });
-    });
-  });
-
   // Skills filter tabs
   const filterBtns = document.querySelectorAll(".filter-btn");
   const skillGroups = document.querySelectorAll(".skill-group");
